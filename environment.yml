@@ -1,0 +1,41 @@
+# Carbump conda environment
+# Create with: conda env create -f environment.yml
+# Activate with: conda activate carbump
+
+name: carbump
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.8,<3.12
+  - pip
+  - numpy
+  - pip:
+    - torch
+    - torchvision
+    - coloredlogs
+    - cycler
+    - decorator
+    - easydict
+    - humanfriendly
+    - imageio
+    - joblib
+    - kiwisolver
+    - matplotlib
+    - natsort
+    - networkx
+    - pandas
+    - Pillow
+    - pyparsing
+    - python-dateutil
+    - pytz
+    - PyWavelets
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - seaborn
+    - six
+    - sk-video
+    - pytorch-lightning>=2.0
+    - torchmetrics

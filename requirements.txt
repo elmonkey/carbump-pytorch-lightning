@@ -1,0 +1,30 @@
+# Core
+torch>=2.0
+torchvision
+pytorch-lightning>=2.0
+torchmetrics>=1.0
+
+# Data & science
+numpy>=1.20,<3
+scipy
+scikit-learn
+scikit-image
+pandas
+
+# Logging & config
+coloredlogs
+easydict
+
+# Plotting & video
+matplotlib
+seaborn
+imageio
+sk-video
+
+# Utils
+natsort
+joblib
+Pillow
+PyWavelets
+networkx
+opencv-python-headless
